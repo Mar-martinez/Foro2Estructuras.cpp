@@ -4,7 +4,7 @@
 using namespace std;
 
 int main()
-{
+
 {
     int opcion;
     do{
@@ -25,8 +25,7 @@ int main()
         else if (opcion==3){
             cout << "aguas 600ml:$15" << endl;
         }        
-
-    } 
-    return 0;
-}
+        while (opcion !=4);
+        return 0;
+    }
 }
